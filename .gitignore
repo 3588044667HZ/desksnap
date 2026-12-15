@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+var/
+.cache/
+*.log
+.idea/
+.vscode/
+.opencode/
+opencode.json
+latest_logs/
+downloaded_files/
+.crewstation/
